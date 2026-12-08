@@ -1,5 +1,5 @@
 [project]
-name = "2026-11-04-tvdi-python"
+name = "tvdi_project"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
