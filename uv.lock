@@ -2453,6 +2453,7 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "basedpyright" },
+    { name = "ipykernel" },
     { name = "jupyterlab-lsp" },
 ]
 
@@ -2469,6 +2470,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "basedpyright", specifier = ">=1.40.2" },
+    { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "jupyterlab-lsp", specifier = ">=5.3.0" },
 ]
 
