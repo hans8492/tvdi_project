@@ -12,3 +12,5 @@ __pycache__/
 .env
 
 steam_data_noclean.csv
+steam_data_clean1.csv
+steam_data_clean2.csv
